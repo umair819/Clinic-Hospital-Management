@@ -171,3 +171,42 @@ Clinic-Hospital-Management/
 - PharmaPOS ki pharmacy module yahan integrate ho sakti hai
 - Ek alag "Dental Clinic" version bhi ban sakta hai baad mein
 - Target: Doctor per clinic ko Rs. 10,000-15,000 mein sell karo
+
+---
+
+## 🔐 Final Phase: Security & Licensing System (Launch Se Pehle Lazim)
+
+> **Is phase ko complete kiye baghair software sell nahi karna!**
+> **Note:** School-App jaisi exact same security implement karo — same architecture hai.
+
+### Steps (School-App Jaisi):
+
+#### Step 1 — PC ID Generation (Python)
+- [ ] `license_manager.py` — Windows `MachineGuid` → SHA256
+- [ ] Fallback: MAC + hostname → SHA256
+
+#### Step 2 — Trial (Server-Side, 15 days)
+- [ ] Server pe register pehli baar, file nahi
+- [ ] "Trial — X days remaining" dikhao
+
+#### Step 3 — License Activation
+- [ ] `XXXX-XXXX-XXXX-XXXX` key
+- [ ] Server API `POST /activate` → `{key, pc_id}` → encrypted local save
+
+#### Step 4 — Startup Validation
+- [ ] PC ID check + expiry + har 3 din online verify
+- [ ] 7-din offline grace
+
+#### Step 5 — Deactivation + 3-Day Lock
+#### Step 6 — Code Protection (PyArmor + mypyc + PyInstaller)
+#### Step 7 — Admin License Panel
+
+### Phase Table:
+| Phase | Tasks | Status |
+|-------|-------|--------|
+| Phase 7 | PC ID + Trial (server) | 🔴 Not Started |
+| Phase 7 | License activation API | 🔴 Not Started |
+| Phase 7 | Startup validation | 🔴 Not Started |
+| Phase 7 | Deactivation + lock | 🔴 Not Started |
+| Phase 7 | Admin license panel | 🔴 Not Started |
+| Phase 7 | PyArmor + PyInstaller build | 🔴 Not Started |
