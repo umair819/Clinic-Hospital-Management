@@ -118,7 +118,7 @@ WhatsApp automation support kare — yeh ek huge underserved market hai.
 ## 📁 Planned Folder Structure
 
 ```
-Clinic-Hospital-Management/
+Clinova/
 ├── app.py                  # Main Flask backend
 ├── database.py             # All DB models & queries
 ├── db_config.json          # DB path config
@@ -167,8 +167,8 @@ Clinic-Hospital-Management/
 
 ## 📝 Notes & Ideas
 
-- School-App ka same architecture reuse kar sakte hain (Flask + SQLite + WhatsApp)
-- PharmaPOS ki pharmacy module yahan integrate ho sakti hai
+- Acadexa ka same architecture reuse kar sakte hain (Flask + SQLite + WhatsApp)
+- RxFlow ki pharmacy module yahan integrate ho sakti hai
 - Ek alag "Dental Clinic" version bhi ban sakta hai baad mein
 - Target: Doctor per clinic ko Rs. 10,000-15,000 mein sell karo
 
@@ -177,9 +177,9 @@ Clinic-Hospital-Management/
 ## 🔐 Final Phase: Security & Licensing System (Launch Se Pehle Lazim)
 
 > **Is phase ko complete kiye baghair software sell nahi karna!**
-> **Note:** School-App jaisi exact same security implement karo — same architecture hai.
+> **Note:** Acadexa jaisi exact same security implement karo — same architecture hai.
 
-### Steps (School-App Jaisi):
+### Steps (Acadexa Jaisi):
 
 #### Step 1 — PC ID Generation (Python)
 - [ ] `license_manager.py` — Windows `MachineGuid` → SHA256
